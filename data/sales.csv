@@ -1,0 +1,11 @@
+transaction_id,date,product,category,region,units,unit_price
+1001,2026-10-03,Widget A,Hardware,North,12,25.00
+1002,2026-10-05,Widget B,Hardware,South,8,40.00
+1003,2026-10-11,Service Plan,Services,North,3,150.00
+1004,2026-10-18,Widget A,Hardware,East,20,25.00
+1005,2026-11-02,Service Plan,Services,West,5,150.00
+1006,2026-11-09,Widget B,Hardware,North,15,40.00
+1007,2026-11-14,Widget C,Hardware,South,6,75.00
+1008,2026-11-21,Service Plan,Services,East,4,150.00
+1009,2026-12-01,Widget A,Hardware,West,30,25.00
+1010,2026-12-06,Widget C,Hardware,North,10,75.00
